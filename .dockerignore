@@ -20,3 +20,5 @@ __pycache__/
 .git/
 # Unit Tests Run On The Laptop, Not In The Image
 tests/
+# Ignore Docs Folder
+*/doc/
